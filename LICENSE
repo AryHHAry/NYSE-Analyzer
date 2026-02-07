@@ -1,0 +1,62 @@
+PROPRIETARY LICENSE
+
+Copyright © 2026 Ary HH. All rights reserved.
+
+NYSE Blue Chips Analyzer Optimizer
+
+This software and associated documentation files (the "Software") are proprietary 
+and confidential. 
+
+IMPORTANT NOTICE:
+This Software is NOT open source and is NOT available for public use, modification, 
+or distribution.
+
+RESTRICTIONS:
+1. No part of this Software may be reproduced, distributed, or transmitted in any 
+   form or by any means, including photocopying, recording, or other electronic or 
+   mechanical methods, without the prior written permission of the copyright owner.
+
+2. You may NOT:
+   - Copy, modify, or create derivative works based on the Software
+   - Distribute, sell, lease, rent, lend, or sublicense the Software
+   - Reverse engineer, decompile, or disassemble the Software
+   - Remove or alter any proprietary notices or labels on the Software
+   - Use the Software for commercial purposes without explicit written permission
+
+3. This Software is provided for evaluation and personal use only by authorized 
+   parties.
+
+DISCLAIMER:
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A 
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT 
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION 
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE 
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+TRADING DISCLAIMER:
+This Software is designed for educational and informational purposes only. It does 
+NOT constitute financial, investment, or trading advice. Trading stocks and 
+securities involves substantial risk of loss. Past performance does not guarantee 
+future results. Users should consult with qualified financial advisors before making 
+any investment decisions.
+
+For licensing inquiries, please contact:
+Ary HH
+Email: aryhharyanto@proton.me
+
+---
+
+Third-Party Licenses:
+This Software uses the following open-source libraries, each subject to their own 
+licenses:
+- Streamlit (Apache License 2.0)
+- Pandas (BSD 3-Clause License)
+- NumPy (BSD License)
+- Matplotlib (PSF License)
+- yfinance (Apache License 2.0)
+- scikit-learn (BSD 3-Clause License)
+- And others as specified in requirements.txt
+
+The above libraries are used in accordance with their respective licenses and remain 
+the property of their respective copyright holders.
